@@ -82,7 +82,8 @@ After downloading, place the files inside:
 ---
 
 ## 👨‍💻 Author
-- Siddhesh Gawade
+- Siddharth Gawade
+- Omkar Biradar
 
 ---
 
