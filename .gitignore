@@ -1,0 +1,4 @@
+model.pkl
+Data/
+__pycache__/
+*.pyc
